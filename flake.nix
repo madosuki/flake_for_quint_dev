@@ -17,6 +17,8 @@
           git
           gnupg
 
+          quint
+
           # js runtime
           nodejs
 
